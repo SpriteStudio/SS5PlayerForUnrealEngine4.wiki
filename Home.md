@@ -25,8 +25,11 @@ OPTPiX SpriteStudio 5 で制作したアニメーションデータを Unreal En
 ### <a name="download">取得する
 
 [本プレイヤー](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4)のリポジトリをFork、Clone、またはzip形式でダウンロードし、ローカルにコピーしてください。  
-再生に必要なファイルはすべて `SpriteStudio5-SDK/Players/Unreal Engine 4` 内にまとまっています。  
+再生に必要なファイルはすべて `Players/Unreal Engine 4` 内にまとまっています。  
 続けて[下記の手順](#how_to_install)に従いプラグインをインストールします。
+
+不具合修正や、新規に実装された機能はまずdevelopブランチにコミットされます。  
+最新版が必要な場合はdevelopブランチをチェックアウトしてください。
 
 ### <a name="how_to_install">インストールする
 
