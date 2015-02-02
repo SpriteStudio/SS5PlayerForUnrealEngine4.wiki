@@ -24,7 +24,7 @@ OPTPiX SpriteStudio 5 で制作したアニメーションデータを Unreal En
 
 ### <a name="download">取得する
 
-[本SDK](https://github.com/SpriteStudio/SpriteStudio5-SDK)のリポジトリをFork、Clone、またはzip形式でダウンロードし、ローカルにコピーしてください。  
+[本プレイヤー](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4)のリポジトリをFork、Clone、またはzip形式でダウンロードし、ローカルにコピーしてください。  
 再生に必要なファイルはすべて `SpriteStudio5-SDK/Players/Unreal Engine 4` 内にまとまっています。  
 続けて[下記の手順](#how_to_install)に従いプラグインをインストールします。
 
@@ -91,7 +91,7 @@ SpriteStudio5フォルダをコピーします。
 
 ### <a name="sample_program">サンプルプログラム
 
-- `SpriteStudio5-SDK\samples\Unreal Engine 4`にアタッチ、コールバック、テクスチャ差し替え、HUD等のサンプルプロジェクトが入っていますので参考にしてください。
+- `samples\Unreal Engine 4`にアタッチ、コールバック、テクスチャ差し替え、HUD等のサンプルプロジェクトが入っていますので参考にしてください。
 - v4.4.3 での動作検証をしています。
 
 ## <a name="notice">ご注意
@@ -108,10 +108,10 @@ SpriteStudio5フォルダをコピーします。
 
 ## <a name="inquiry">お問い合わせ
 
-### <a href="https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=question%2CUnrealEngine4" target="_blank">FAQ</a>
+### <a href="https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/issues?labels=question%2CUnrealEngine4" target="_blank">FAQ</a>
 
 ### <a name="report_issue_bug">不具合を報告する
-1. <a href="https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=bug%2CUnrealEngine4&state=open" target="_blank">こちら</a>で既に同じ内容の不具合が無いかご確認ください。  
+1. <a href="https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/issues?labels=bug%2CUnrealEngine4&state=open" target="_blank">こちら</a>で既に同じ内容の不具合が無いかご確認ください。  
 
 1. 同じ内容の報告があった場合
  - 何か追加情報がある場合はコメントに書いて下さい。
@@ -133,7 +133,7 @@ SpriteStudio5フォルダをコピーします。
  - **※重要なデータを含んでいる場合は、添付ファイルを暗号化し、パスワードは別途お知らせください。**
 
 ### <a name="report_issue_question">質問を投稿する
-1. <a href="https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=question%2CUnrealEngine4" target="_blank">こちら</a>で既に同じ内容の質問が無いかご確認ください。  
+1. <a href="https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/issues?labels=question%2CUnrealEngine4" target="_blank">こちら</a>で既に同じ内容の質問が無いかご確認ください。  
 
 1. 同じ内容の質問があった場合
  - 何か追加情報がある場合はコメントに書いて下さい。
@@ -146,7 +146,7 @@ SpriteStudio5フォルダをコピーします。
  - [Submit new issue] を押して完了です。
 
 ### <a name="report_issue_request">要望を投稿する
-1. <a href="https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=question%2CUnrealEngine4" target="_blank">こちら</a>で既に同じ内容の要望が無いかご確認ください。  
+1. <a href="https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/issues?labels=question%2CUnrealEngine4" target="_blank">こちら</a>で既に同じ内容の要望が無いかご確認ください。  
 
 1. 同じ内容の要望があった場合
  - 何か追加情報がある場合はコメントに書いて下さい。
