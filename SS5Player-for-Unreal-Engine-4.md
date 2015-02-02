@@ -1,0 +1,159 @@
+# SS5Player for Unreal Engine 4 v0.9 プレビュー版
+
+## 概要
+
+OPTPiX SpriteStudio 5 で制作したアニメーションデータを Unreal Engine 4 上で再生するためのプログラムです。  
+プラグイン形式で提供しています。
+
+## <a name="supported_ue4_version">対応している Unreal Engine 4 のバージョン
+
+- ビルド済みプラグインは、UE4.4 Windows版のみに対応しています。
+- その他のバージョンやプラットフォームで使用する場合は、「ビルド手順.txt」を参照してC++ソースコードのビルドを行って下さい。
+- ソースコードは UE4.4/4.5/4.6 に対応しています。
+
+## <a name="tutorial">チュートリアル
+
+導入手順から、基本的な使い方、Blueprintとコンポーネントのリファレンスまで一通りの情報が下記のリンク先に詳しく書かれています。  
+
+<a href="http://historia.co.jp/archives/tag/spritestudio" target="_blank">ヒストリア様のSpriteStudio記事  </a>
+
+※こちらを一通り見れば後述のプラグインの準備、インポート、使い方については特に読む必要はありません。  
+※<a href="http://historia.co.jp/" target="_blank">ヒストリア様</a>は本プラグインの開発を担当してくださっています。
+
+## <a name="ready">プラグインの準備
+
+### <a name="download">取得する
+
+[本SDK](https://github.com/SpriteStudio/SpriteStudio5-SDK)のリポジトリをFork、Clone、またはzip形式でダウンロードし、ローカルにコピーしてください。  
+再生に必要なファイルはすべて `SpriteStudio5-SDK/Players/Unreal Engine 4` 内にまとまっています。  
+続けて[下記の手順](#how_to_install)に従いプラグインをインストールします。
+
+### <a name="how_to_install">インストールする
+
+はじめに下記の手順でUnrealEngineにプラグインをインストールしておきます。
+
+1. プロジェクトフォルダ（.uprojectファイルが存在するフォルダ）のPluginsフォルダ以下に、
+SpriteStudio5フォルダをコピーします。
+
+2. プロジェクトを開き、UnrealEngine4の下記のメニューからPluginsウィンドウを開きます。
+  Window -> Plugins
+
+3. Pluginsウィンドウの左側のリストから、Installed -> SpriteStudio5 を選択します。
+
+4. OPTPiX SpriteStudio5 Player for UE4 の「Enabled」チェックボックスをONにします。
+
+### <a name="for_ue4_5_4_6">UE4.5、UE4.6で使用する場合
+
+このプラグインは UE4.4/4.5/4.6に対応しています。
+但し、UE4.5/4.6で全機能を使用するためには、エンジンコードを修正する必要があります。
+詳細は SsVersion.h をご確認下さい。
+
+  - １．プロジェクトフォルダ（.uprojectファイルが存在するフォルダ）のPluginsフォルダ以下に、
+SpriteStudio5フォルダをコピーします。
+
+  - ２．GitHubから取得したエンジンコードから、下記のフォルダ以下を取得します。
+(https://github.com/EpicGames/UnrealEngine)
+  UnrealEngine\Engine\Source\ThredParty\FBX
+  UnrealEngine\Engine\Source\ThredParty\ForsythTriOO
+  UnrealEngine\Engine\Source\ThredParty\HACD
+  UnrealEngine\Engine\Source\ThredParty\nvTriStrip
+  UnrealEngine\Engine\Source\ThredParty\Windows\DX9
+
+  - ３．先ほど取得したフォルダ以下の全ファイルを、エンジンのインストールフォルダの同階層にコピーします。
+(デフォルトでは C:\Program Files\Unreal Engine\[VERSION]\Engine\Source\ThirdParty)
+
+  - ４．SsVersion.h を開いて、使用するエンジンバージョンに応じて#defineをコメントアウトします。
+デフォルトでは UE4.4 用の設定になっています。
+
+  - ５．通常のUE4のビルド手順い沿ってビルドして下さい。
+
+## <a name="how_to_use">使い方
+
+### <a name="how_to_import">アニメーションをインポートする
+
+アニメーションはsspjファイル単位でインポートします。
+
+ - sspjファイルをContentBrowserにドラッグ＆ドロップして下さい。
+ - sspjアセットと、必要なテクスチャがロードされます。
+ - sspjアセットをダブルクリックすると、ビューアが起動し、内容を確認出来ます。
+
+### <a name="how_to_play">アニメーションを再生する
+
+#### Actorから利用する
+ - Actorを継承したBluePrintを作成し、Componentに「SsPlayer」を追加します。
+ - 追加したSsPlayerの「SsAsset」プロパティに、インポートしたsspjアセットをセットします。
+ - 具体的なBluePrintからの使用方法については、サンプルプロジェクトを参照して下さい。
+
+#### HUDに利用する
+ - SsHUDを継承したBluePrintを作成し、GameModeのHUDに登録します。
+ - Actorと同様、SsPlayerコンポーネントを追加し、「bDrawMesh」プロパティをオフにします。
+ - 具体的なBluePrintからの使用方法については、サンプルプロジェクトを参照して下さい。
+
+### <a name="sample_program">サンプルプログラム
+
+- `SpriteStudio5-SDK\samples\Unreal Engine 4`にアタッチ、コールバック、テクスチャ差し替え、HUD等のサンプルプロジェクトが入っていますので参考にしてください。
+- v4.4.3 での動作検証をしています。
+
+## <a name="notice">ご注意
+
+- <a name="warning_about_data">アニメーションデータ作成時の注意点
+
+ - Ver.4 互換をOFFにしてください。  
+   アニメーションの"プロジェクトの設定"->"互換性"にあるVer.4互換に関連する項目はすべてチェックを外した状態でアニメーションを作成してください。  
+   いずれかにチェックが付いている場合、OPTPiX SpriteStudio 5 上と描画結果が異なることになります。
+
+ - 使えない機能があります。  
+   アルファブレンドはMIXのみ、カラーブレンドは乗算のみ有効です。また Z座標、当たり半径は反映されません。  
+   [対応している機能の一覧表](https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/)
+
+## <a name="inquiry">お問い合わせ
+
+### <a href="https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=question%2CUnrealEngine4" target="_blank">FAQ</a>
+
+### <a name="report_issue_bug">不具合を報告する
+1. <a href="https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=bug%2CUnrealEngine4&state=open" target="_blank">こちら</a>で既に同じ内容の不具合が無いかご確認ください。  
+
+1. 同じ内容の報告があった場合
+ - 何か追加情報がある場合はコメントに書いて下さい。
+
+1. 同じ内容の報告がない場合
+ - [New Issue]ボタンを押して新規作成します。
+ - ページ右の [Add Labels] で[UnrealEngine4]と[bug]を選択します。
+ - 概要を Title に記入し、
+ - 詳細を Leave a comment に記入します。
+  - 同じ欄に、ご利用の SS5Player のバージョンを記載
+  - 同じ欄に、ご利用の UnrealEngine のバージョンを記載
+ - [Submit new issue] を押して完了です。
+
+1. 再現データの添付が必要な場合
+ - メール添付にて送付してください。
+ - 宛て先はウェブテクノロジの専用アドレス `github-spritestudio@webtech.co.jp` になります。
+ - <a href="mailto:github-spritestudio@webtech.co.jp?subject=[SS5PlayerForUE4]Inquiry&body=Issue%20のURL:%0d%0a※issue投稿後のURLをコピーペーストして下さい。">クリックするとメーラーが起動します。</a>
+ - **※送信する前に宛先が上記アドレスと相違ないかご確認ください。**
+ - **※重要なデータを含んでいる場合は、添付ファイルを暗号化し、パスワードは別途お知らせください。**
+
+### <a name="report_issue_question">質問を投稿する
+1. <a href="https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=question%2CUnrealEngine4" target="_blank">こちら</a>で既に同じ内容の質問が無いかご確認ください。  
+
+1. 同じ内容の質問があった場合
+ - 何か追加情報がある場合はコメントに書いて下さい。
+
+1. 同じ内容の質問がない場合
+ - [New Issue]ボタンを押して新規作成します。
+ - ページ右の [Add Labels] で[UnrealEngine4]と[question]を選択します。
+ - 概要を Title に記入し、
+ - 詳細を Leave a comment に記入して、
+ - [Submit new issue] を押して完了です。
+
+### <a name="report_issue_request">要望を投稿する
+1. <a href="https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=question%2CUnrealEngine4" target="_blank">こちら</a>で既に同じ内容の要望が無いかご確認ください。  
+
+1. 同じ内容の要望があった場合
+ - 何か追加情報がある場合はコメントに書いて下さい。
+
+1. 同じ内容の要望がない場合
+ - [New Issue]ボタンを押して新規作成します。
+ - ページ右の [Add Labels] で[UnrealEngine4]と[request]を選択します。
+ - 概要を Title に記入し、
+ - 詳細を Leave a comment に記入して、
+ - [Submit new issue] を押して完了です。
