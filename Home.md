@@ -1,7 +1,12 @@
+==============================================================================
+
+# SS5Player for Unreal Engine 4
+
+  Copyright(C) Web Technology Corp. All rights reserved.
+
+==============================================================================
 # SS5Player for Unreal Engine 4 v0.9 プレビュー版
-----
-Copyright(C) Web Technology Corp. All rights reserved.
-----
+
 ## 概要
 
 OPTPiX SpriteStudio 5 で制作したアニメーションデータを Unreal Engine 4 上で再生するためのプログラムです。  
