@@ -1,6 +1,6 @@
 ### はじめに
 - [ライセンス](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/blob/master/LICENSE)
-- [対応しているUE4のバージョン](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/wiki/UnrealEngine4#supported_ue4_version)
+- [対応しているUE4のバージョン](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/wiki/home#supported_ue4_version)
 
 ### アップデート
 - [更新履歴](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/blob/develop/Players/Unreal%20Engine%204/SpriteStudio5/CHANGELOG.md)
