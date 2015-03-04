@@ -154,7 +154,7 @@ SpriteStudio5フォルダをコピーします。
  - [Submit new issue] を押して完了です。
 
 ### <a name="report_issue_request">要望を投稿する
-1. <a href="https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/issues?labels=question%2CUnrealEngine4" target="_blank">こちら</a>で既に同じ内容の要望が無いかご確認ください。  
+1. <a href="https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/issues?labels=request%2CUnrealEngine4" target="_blank">こちら</a>で既に同じ内容の要望が無いかご確認ください。  
 
 1. 同じ内容の要望があった場合
  - 何か追加情報がある場合はコメントに書いて下さい。
