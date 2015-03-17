@@ -3,7 +3,8 @@
 - [対応しているUE4のバージョン](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/wiki/home#supported_ue4_version)
 
 ### アップデート
-- [更新履歴](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/commits/develop)
+- [更新履歴master](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/commits/master)
+- [更新履歴develop](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/commits/develop)
 - [既知の不具合](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/issues?labels=bug%2CUnrealEngine4&state=open)
 - [未対応の課題](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/issues?q=is%3Aopen+label%3AUnrealEngine4+-label%3Abug+-label%3Aquestion)
 
