@@ -1,6 +1,6 @@
 ==============================================================================
 
-# SS5Player for Unreal Engine 4 v0.9.1 プレビュー版
+# SS5Player for Unreal Engine 4 v1.0.0
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
@@ -12,9 +12,8 @@ OPTPiX SpriteStudio 5 で制作したアニメーションデータを Unreal En
 
 ## <a name="supported_ue4_version">対応している Unreal Engine 4 のバージョン
 
-- ビルド済みプラグインは、UE4.7.0、UE4.7.1 Windows版のみに対応しています。
-- その他のバージョンやプラットフォームで使用する場合は、「ビルド手順.txt」を参照してC++ソースコードのビルドを行って下さい。
-- ソースコードは UE4.4/4.5/4.6/4.7 に対応しています。
+- ビルド済みプラグインは、UE4.7 Windows/Mac版に対応しています。
+- ソースコードは UE4.7 に対応しています。
 
 ## <a name="tutorial">チュートリアル
 
@@ -26,6 +25,8 @@ OPTPiX SpriteStudio 5 で制作したアニメーションデータを Unreal En
 ※<a href="http://historia.co.jp/" target="_blank">ヒストリア様</a>は本プラグインの開発を担当してくださっています。
 
 ## <a name="ready">プラグインの準備
+
+現在、v0.9 プレビュー版の内容を含んでいますのでご注意下さい
 
 ### <a name="download">取得する
 
