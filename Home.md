@@ -20,7 +20,7 @@ OPTPiX SpriteStudio 5 で制作したアニメーションデータを Unreal En
 
 導入手順から、基本的な使い方、Blueprintとコンポーネントのリファレンスまで一通りの情報が下記のリンク先に詳しく書かれています。  
 
-<a href="http://historia.co.jp/spritestudio" target="_blank">ヒストリア様のSpriteStudio記事  </a>
+<a href="http://historia.co.jp/spritestudio" target="_blank">ヒストリア様のSpriteStudio記事  </a>  
 <a href="http://historia.co.jp/archives/tag/spritestudio" target="_blank">SpriteStudioの記事一覧  </a>
 
 ※こちらを一通り見れば後述のプラグインの準備、インポート、使い方については特に読む必要はありません。  
