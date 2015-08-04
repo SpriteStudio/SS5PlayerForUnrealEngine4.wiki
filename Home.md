@@ -48,6 +48,10 @@ SpriteStudio5.5の新機能に対応したSS5Player for Unreal Engine 4を v1.1.
 不具合修正や、新規に実装された機能はまずdevelopブランチにコミットされます。  
 最新版が必要な場合はdevelopブランチをチェックアウトしてください。
 
+Gitを使用していない方はこちらからZipファイルが取得できます。  
+[master 版](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/tree/master/)  
+[develop 版](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/tree/develop/)  
+
 ### <a name="how_to_install">インストールする
 
 はじめに下記の手順でUnrealEngineにプラグインをインストールしておきます。
