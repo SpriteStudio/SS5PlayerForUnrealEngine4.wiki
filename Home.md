@@ -38,7 +38,7 @@ SpriteStudio5.5の新機能に対応したSS5Player for Unreal Engine 4を v1.1.
 ## <a name="ready">プラグインの準備
 
 - シェーダファイルをエンジンのインストールフォルダにコピーします。
-- SsPlayerExamples\Plugins\SpriteStudio5\Shaders\に含まれる「SsOffScreenShader.usf」をエンジンのシェーダーフォルダ（例：Epic Games\バージョン番号\Engine\Shaders\）にコピーします。
+- SsPlayerExamples\Plugins\SpriteStudio5\Shaders\に含まれる「SsOffScreenShader.usf」をエンジンのシェーダーフォルダ（例：Unreal Engine 4\Epic Games\バージョン番号\Engine\Shaders\）にコピーします。
 
 ### <a name="download">取得する
 
