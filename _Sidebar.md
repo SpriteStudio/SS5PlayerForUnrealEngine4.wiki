@@ -16,6 +16,7 @@
 - [UE4.5、UE4.6で使用する方法](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/wiki/home#for_ue4_5_4_6)
 
 ### 使い方
+- [インポートの設定](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/wiki/home#how_to_importsettings)
 - [アニメーションのインポート](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/wiki/home#how_to_import)
 - [アニメーションの再生](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/wiki/home#how_to_play)
 - [サンプル](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/wiki/home#sample_program)
