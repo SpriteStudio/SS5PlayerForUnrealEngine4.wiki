@@ -90,6 +90,10 @@ SpriteStudio5フォルダをコピーします。
 
 ## <a name="how_to_use">使い方
 
+### <a name="how_to_importsettings">インポート設定を確認する  
+
+編集＞エディタの環境設定でインポート時の挙動を設定する事ができます。  
+
 ### <a name="how_to_import">アニメーションをインポートする
 
 アニメーションはsspjファイル単位でインポートします。
