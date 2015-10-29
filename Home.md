@@ -150,7 +150,7 @@ SpriteStudio5フォルダをコピーします。
 Title欄に先頭にバージョン番号をvX.X.Xとつけて概要を記入し、Leave a comment に詳細を記入します。  
 [Submit new issue] ボタンを押して完了です。後ほど担当者が確認しコメントいたします。  
   - <a href="https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/issues/" target="_blank">こちらのリンクからIssuesページを開き</a>緑の[New Issue]ボタンを押すと投稿フォームが開きます。  
-![New Issueボタン](https://raw.githubusercontent.com/wiki/SpriteStudio/SS5PlayerForUnrealEngine4/image/newissue.png)
+![New Issueボタン](https://raw.githubusercontent.com/wiki/SpriteStudio/SpriteStudio5-SDK/image/newissue.png)
 
 - 再現データの添付が必要な場合  
   - ウェブテクノロジの専用メールアドレス `github-spritestudio@webtech.co.jp` に添付して送付してください。  
