@@ -1,6 +1,6 @@
 ==============================================================================
 
-# SS5Player for Unreal Engine 4 v1.0.4
+# SS5Player for Unreal Engine 4 v1.1.0
   Copyright(C) Web Technology Corp. All rights reserved.
 
 ==============================================================================
@@ -16,15 +16,11 @@ OPTPiX SpriteStudio 5 で制作したアニメーションデータを Unreal En
 - 以前のバージョンに対応したプレイヤーについてはGitHubの過去Tagから取得してください。
 
 ## （重要）SpriteStudio5.5の対応について
-SpriteStudio5.5では機能追加に伴いアニメーションファイルのフォーマットが変更（新機能分の情報が追加）となります。  
+SS5Player for Unreal Engine 4 v1.1.0ではSpriteStudio5.5、SpriteStudio5.6に対応しております。  
+[新機能についてはヒストリア様のv1.1.0紹介記事を参照してください。](http://historia.co.jp/archives/4059)  
+SS5Player for Unreal Engine 4 v1.0.xからアップデートを行う場合、アニメーションを再インポートしてください。  
+[再インポートの方法はこちら](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/issues/7)を参照してください。  
   
-SS5Player for Unreal Engine 4 v1.0.2では新機能エフェクト機能を使用したアニメーションを使用した場合に、ワーニングの表示を行い、NULLパーツへ変換し出力する事で互換性を維持します。  
-事故を防ぐためにもをSS5Player for Unreal Engine 4 v1.0.2へ更新していただきますようにお願いいたします。
-  
-SpriteStudio5.5の新機能に対応したSS5Player for Unreal Engine 4を v1.1.0として作成する予定です。
-インポートしたアニメーションデータの互換性を保った状態でバーションアップできる形で考えておりますが、互換性が保てない場合アニメーションの再インポートが必要となる可能性があります。  
-プロジェクトの都合などで再インポートができない場合はを継続してSS5Player for Unreal Engine 4 v1.0.2を使用する事を検討していただく必要がある事をあらかじめご了承ください。  
-
 ## <a name="tutorial">チュートリアル
 
 導入手順から、基本的な使い方、Blueprintとコンポーネントのリファレンスまで一通りの情報が下記のリンク先に詳しく書かれています。  
