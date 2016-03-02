@@ -122,9 +122,8 @@ SpriteStudio5フォルダをコピーします。
    アニメーションの"プロジェクトの設定"->"互換性"にあるVer.4互換に関連する項目はすべてチェックを外した状態でアニメーションを作成してください。  
    いずれかにチェックが付いている場合、OPTPiX SpriteStudio 5 上と描画結果が異なることになります。
 
- - 使えない機能があります。  
-   アルファブレンドはMIXのみ、カラーブレンドは乗算のみ有効です。また Z座標、当たり半径は反映されません。  
-   [対応している機能の一覧表](https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/)
+ - 制限について  
+   [こちらのページを参照してください。■TIPS/制限事項](http://historia.co.jp/spritestudio/9)
 
 ## <a name="inquiry">お問い合わせ
 
