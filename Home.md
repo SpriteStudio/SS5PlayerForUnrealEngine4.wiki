@@ -30,7 +30,9 @@ SS5Player for Unreal Engine 4 v1.0.xからアップデートを行う場合、�
 
 ※こちらを一通り見れば後述のプラグインの準備、インポート、使い方については特に読む必要はありません。  
 ※<a href="http://historia.co.jp/" target="_blank">ヒストリア様</a>は本プラグインの開発を担当してくださっています。
-
+  
+既存プロジェクトのSS5PlayerForUE4の更新方法は[こちらを参照してください。](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/issues/17)    
+  
 ## <a name="ready">プラグインの準備
 
 - シェーダファイルをエンジンのインストールフォルダにコピーします。  
