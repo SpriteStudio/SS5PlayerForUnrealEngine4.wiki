@@ -1,6 +1,6 @@
 ==============================================================================
 
-# SS5Player for Unreal Engine 4 v1.1.1
+# SS5Player for Unreal Engine 4 v1.1.2
   Copyright(C) Web Technology Corp. All rights reserved.
 
 ==============================================================================
