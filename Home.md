@@ -15,10 +15,16 @@ OPTPiX SpriteStudio 5 で制作したアニメーションデータを Unreal En
 - プラグイン、ソースコードの対応バージョンについては[README](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/blob/master/README.md)を確認してください。
 - 以前のバージョンに対応したプレイヤーについてはGitHubの過去Tagから取得してください。
 
-## （重要）SpriteStudio5.5の対応について
-SS5Player for Unreal Engine 4 v1.1.0ではSpriteStudio5.5、SpriteStudio5.6に対応しております。  
-[新機能についてはヒストリア様のv1.1.0紹介記事を参照してください。](http://historia.co.jp/archives/4059)  
-SS5Player for Unreal Engine 4 v1.0.xからアップデートを行う場合、アニメーションを再インポートしてください。  
+## （重要）SpriteStudio5.7の対応について  
+SpriteStudio5.7ではエフェクト機能に再現性の向上や要望の対応のため大幅な変更を行いました。  
+これによりSpriteStudio5.6.1で作成したエフェクトの挙動がSpriteStudio5.7では変化します。  
+SS5Player for Unreal Engine 4 v1.2.0ではSpriteStudio5.7のエフェクト機能に対応しています。  
+プレイヤーのアップデートを行う場合はSpriteStudio5.7にてエフェクトの挙動を確認、調整してください。  
+SpriteStudio5.6.1のエフェクト機能を使用する場合、プレイヤーのアップデートを行わない事を検討してください。  
+  
+[新機能についてはヒストリア様のv1.2.0紹介記事を参照してください。](http://historia.co.jp/archives/5109)  
+  
+SS5Player for Unreal Engine 4 v1.1.xからアップデートを行う場合、アニメーションを再インポートしてください。  
 [再インポートの方法はこちら](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/issues/7)を参照してください。  
   
 ## <a name="tutorial">チュートリアル
