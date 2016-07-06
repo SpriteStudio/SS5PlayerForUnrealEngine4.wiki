@@ -24,7 +24,7 @@ SpriteStudio5.6.1のエフェクト機能を使用する場合、プレイヤー
   
 [新機能についてはヒストリア様のv1.2.0紹介記事を参照してください。](http://historia.co.jp/archives/5109)  
   
-SS5Player for Unreal Engine 4 v1.1.xからアップデートを行う場合、アニメーションを再インポートしてください。  
+SS5Player for Unreal Engine 4 v1.1.xからアップデートを行う場合、エフェクト機能を使用しているアニメーションデータは再インポートが必要です。  
 [再インポートの方法はこちら](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/issues/7)を参照してください。  
   
 ## <a name="tutorial">チュートリアル
