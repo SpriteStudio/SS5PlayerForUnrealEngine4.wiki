@@ -67,32 +67,6 @@ SpriteStudio5フォルダをコピーします。
 
 4. OPTPiX SpriteStudio5 Player for UE4 の「Enabled」チェックボックスをONにします。
 
-
-### <a name="for_ue4_5_4_6">UE4.5、UE4.6で使用する場合
-
-このプラグインは UE4.4/4.5/4.6/4.7に対応しています。
-但し、UE4.5/4.6で全機能を使用するためには、エンジンコードを修正する必要があります。
-詳細は SsVersion.h をご確認下さい。
-
-  - １．プロジェクトフォルダ（.uprojectファイルが存在するフォルダ）のPluginsフォルダ以下に、
-SpriteStudio5フォルダをコピーします。
-
-  - ２．GitHubから取得したエンジンコードから、下記のフォルダ以下を取得します。
-(https://github.com/EpicGames/UnrealEngine)
-  UnrealEngine\Engine\Source\ThredParty\FBX
-  UnrealEngine\Engine\Source\ThredParty\ForsythTriOO
-  UnrealEngine\Engine\Source\ThredParty\HACD
-  UnrealEngine\Engine\Source\ThredParty\nvTriStrip
-  UnrealEngine\Engine\Source\ThredParty\Windows\DX9
-
-  - ３．先ほど取得したフォルダ以下の全ファイルを、エンジンのインストールフォルダの同階層にコピーします。
-(デフォルトでは C:\Program Files\Unreal Engine\[VERSION]\Engine\Source\ThirdParty)
-
-  - ４．SsVersion.h を開いて、使用するエンジンバージョンに応じて#defineをコメントアウトします。
-デフォルトでは UE4.7 用の設定になっています。
-
-  - ５．通常のUE4のビルド手順い沿ってビルドして下さい。
-
 ### <a name="for_mac">Macで使用する場合
 
 C++プロジェクトの場合は、特に追加の手順は必要ありません。
