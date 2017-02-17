@@ -67,19 +67,6 @@ SpriteStudio5フォルダをコピーします。
 
 4. OPTPiX SpriteStudio5 Player for UE4 の「Enabled」チェックボックスをONにします。
 
-### <a name="for_mac">Macで使用する場合
-
-C++プロジェクトの場合は、特に追加の手順は必要ありません。
-Pluginsフォルダにコピー後に、通常の手順でビルドして下さい。
-
-BPプロジェクトの場合、予めC++プロジェクトに変換しておく必要があります。
-
-C++プロジェクトに変換するには、プロジェクトに空のコードを追加して下さい。
-https://docs.unrealengine.com/latest/JPN/Programming/Development/ManagingGameCode/index.html
-
-
-
-
 
 ### <a name="for_ue4_5_4_6">UE4.5、UE4.6で使用する場合
 
@@ -105,6 +92,17 @@ SpriteStudio5フォルダをコピーします。
 デフォルトでは UE4.7 用の設定になっています。
 
   - ５．通常のUE4のビルド手順い沿ってビルドして下さい。
+
+### <a name="for_mac">Macで使用する場合
+
+C++プロジェクトの場合は、特に追加の手順は必要ありません。
+Pluginsフォルダにコピー後に、通常の手順でビルドして下さい。
+
+BPプロジェクトの場合、予めC++プロジェクトに変換しておく必要があります。
+
+C++プロジェクトに変換するには、プロジェクトに空のコードを追加して下さい。
+https://docs.unrealengine.com/latest/JPN/Programming/Development/ManagingGameCode/index.html
+
 
 ## <a name="how_to_use">使い方
 
