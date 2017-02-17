@@ -14,6 +14,7 @@
 - [取得](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/wiki/home#download)
 - [インストール](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/wiki/home#how_to_install)
 - [UE4.5、UE4.6で使用する方法](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/wiki/home#for_ue4_5_4_6)
+- [Macでの使用](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/wiki/home#for_mac)
 
 ### 使い方
 - [インポートの設定](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/wiki/home#how_to_importsettings)
