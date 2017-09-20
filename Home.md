@@ -41,8 +41,10 @@ SS5Player for Unreal Engine 4 v1.1.xからアップデートを行う場合、�
   
 ## <a name="ready">プラグインの準備
 
-- シェーダファイルをエンジンのインストールフォルダにコピーします。  
-  SsPlayerExamples\Plugins\SpriteStudio5\Shaders\に含まれる「SsOffScreenShader.usf」をエンジンのシェーダーフォルダ（例：Unreal Engine 4\Epic Games\バージョン番号\Engine\Shaders\）にコピーします。
+- シェーダファイルをエンジンのインストールフォルダにコピーします。(UE4.17以前)  
+  SsPlayerExamples\Plugins\SpriteStudio5\Shaders\に含まれる「SsOffScreenShader.usf」をエンジンのシェーダーフォルダ（例：Unreal Engine 4\Epic Games\バージョン番号\Engine\Shaders\）にコピーします。  
+  UE4.17からこの作業は必要なくなりました。  
+
 
 ### <a name="download">取得する
 
