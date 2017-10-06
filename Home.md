@@ -13,7 +13,7 @@ OPTPiX SpriteStudio 5 で制作したアニメーションデータを Unreal En
 
 - ビルド済みプラグインは、Windows版に対応しています。（UE4.15より、Mac版はソースコードのみの提供となりました）
 - プラグイン、ソースコードの対応バージョンについては[README](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/blob/master/README.md)を確認してください。
-- 以前のバージョンに対応したプレイヤーについてはGitHubの過去Tagから取得してください。
+- 以前のバージョンに対応したプレイヤーについては[GitHubの過去Tag](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/releases)から取得してください。
 - 基本的に最新バージョンに対応して行きたいと思いますが、Preview版はリリース版での仕様変更が発生する可能性がありますので対応外とさせていただきます。ご了承ください。  
 
 ## （重要）SpriteStudio5.7の対応について  
