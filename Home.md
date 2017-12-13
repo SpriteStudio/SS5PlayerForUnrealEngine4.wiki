@@ -30,8 +30,9 @@ SS5Player for Unreal Engine 4 v1.1.xからアップデートを行う場合、�
   
 ## <a name="tutorial">チュートリアル
 
-導入手順から、基本的な使い方、Blueprintとコンポーネントのリファレンスまで一通りの情報が下記のリンク先に詳しく書かれています。  
-
+導入手順はこちらを参照してください。
+[【Ver.5.8】Unreal Engine 4での表示方法](http://www.webtech.co.jp/help/ja/spritestudio/guide/output/unrealengine4/)
+基本的な使い方、Blueprintとコンポーネントのリファレンスまで一通りの情報が下記のリンク先に詳しく書かれています。  
 <a href="http://historia.co.jp/spritestudio" target="_blank">ヒストリア様のSpriteStudio記事  </a>  
 <a href="http://historia.co.jp/archives/tag/spritestudio" target="_blank">SpriteStudioの記事一覧  </a>
 
