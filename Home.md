@@ -29,17 +29,13 @@ SS5Player for Unreal Engine 4 v1.1.xからアップデートを行う場合、�
 [再インポートの方法はこちら](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/issues/7)を参照してください。  
   
 ## <a name="tutorial">チュートリアル
-
-導入手順はこちらを参照してください。  
-[【Ver.5.8】Unreal Engine 4での表示方法](http://www.webtech.co.jp/help/ja/spritestudio/guide/output/unrealengine4/)  
-基本的な使い方、Blueprintとコンポーネントのリファレンスまで一通りの情報が下記のリンク先に詳しく書かれています。  
-<a href="http://historia.co.jp/spritestudio" target="_blank">ヒストリア様のSpriteStudio記事  </a>  
-<a href="http://historia.co.jp/archives/tag/spritestudio" target="_blank">SpriteStudioの記事一覧  </a>
-
-※こちらを一通り見れば後述のプラグインの準備、インポート、使い方については特に読む必要はありません。  
-※<a href="http://historia.co.jp/" target="_blank">ヒストリア様</a>は本プラグインの開発を担当してくださっています。
-  
-既存プロジェクトのSS5PlayerForUE4の更新方法は[こちらを参照してください。](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/issues/17)    
+導入手順から、基本的な使い方、まで一通りの情報が下記のリンク先に詳しく書かれています。  
+- [SS6PlayerForUE4の導入方法](http://www.webtech.co.jp/help/ja/spritestudio/guide/output/unrealengine4/)  
+- [Blueprintのリファレンス](http://historia.co.jp/archives/1652/)  
+- [SsPlayerコンポーネントのリファレンス](http://historia.co.jp/archives/1648/)  
+- [Actorからの基本的な使用方法](http://historia.co.jp/archives/1639/)  
+- <a href="http://historia.co.jp/archives/tag/spritestudio" target="_blank">ヒストリア様のSpriteStudio記事一覧  </a>
+- 既存プロジェクトのSS5PlayerForUE4の更新方法は[こちらを参照してください。](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/issues/17)    
   
 ## <a name="ready">プラグインの準備
 
