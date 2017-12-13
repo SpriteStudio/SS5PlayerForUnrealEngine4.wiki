@@ -36,6 +36,7 @@ SS5Player for Unreal Engine 4 v1.1.xからアップデートを行う場合、�
 - [Actorからの基本的な使用方法](http://historia.co.jp/archives/1639/)  
 - <a href="http://historia.co.jp/archives/tag/spritestudio" target="_blank">ヒストリア様のSpriteStudio記事一覧  </a>
 - 既存プロジェクトのSS5PlayerForUE4の更新方法は[こちらを参照してください。](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/issues/17)    
+※<a href="http://historia.co.jp/" target="_blank">ヒストリア様</a>は本プラグインの開発を担当してくださっています。
   
 ## <a name="ready">プラグインの準備
 
