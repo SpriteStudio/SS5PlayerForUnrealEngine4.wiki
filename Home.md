@@ -8,6 +8,10 @@
 
 OPTPiX SpriteStudio 5 で制作したアニメーションデータを Unreal Engine 4 上で再生するためのプログラムです。  
 プラグイン形式で提供しています。
+### SS5Player for Unreal Engine 4は開発を終了しました。  
+[現在開発中のSS6Player for Unreal Engine 4はこちらです。](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki)  
+※SS5Player for Unreal Engine 4の今後のサポート等はUE4のバージョンアップに伴うプラグインのビルド対応を2018/12まで提供する予定です。
+
 
 ## <a name="supported_ue4_version">対応している Unreal Engine 4 のバージョン
 
